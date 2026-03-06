@@ -1,0 +1,81 @@
+body {
+font-family: Arial, sans-serif;
+margin: 0;
+padding: 0;
+background: #f4f4f4;
+color: #333;
+transition: background 0.4s, color 0.4s;
+}
+
+header {
+display: flex;
+justify-content: space-between;
+align-items: center;
+padding: 20px;
+background: #222;
+color: white;
+}
+
+#theme-toggle {
+padding: 8px 15px;
+border: none;
+cursor: pointer;
+background: #ff9800;
+color: white;
+border-radius: 5px;
+}
+
+.gallery {
+display: grid;
+grid-template-columns: repeat(auto-fit, minmax(250px,1fr));
+gap: 20px;
+padding: 40px;
+}
+
+.card {
+background: white;
+border-radius: 10px;
+overflow: hidden;
+box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+text-align: center;
+padding-bottom: 20px;
+opacity: 0;
+transform: translateY(30px);
+animation: fadeIn 1s forwards;
+}
+
+.card img {
+width: 100%;
+height: 200px;
+object-fit: cover;
+}
+
+.card:hover {
+transform: scale(1.05);
+transition: transform 0.3s;
+}
+
+button {
+padding: 10px 20px;
+background: #007bff;
+color: white;
+border: none;
+border-radius: 5px;
+cursor: pointer;
+}
+
+@keyframes fadeIn {
+to {
+opacity: 1;
+transform: translateY(0);
+}
+}
+
+.dark-mode {
+background: #121212;
+color: white;
+}
+
+.dark-mode .card {
+background: #1e1e1e;
+}
